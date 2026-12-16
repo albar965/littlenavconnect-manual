@@ -15,7 +15,7 @@ It allows to run *Little Navconnect* without main window.
 
 .. figure:: ../images/traymenu.jpg
 
-      *Little Navconnect* taskbar tray icon on Windows with the context menu after right click. The main window is hidden.
+      *Little Navconnect* taskbar tray icon on Windows with the context menu after right-click. The main window is hidden.
 
 .. figure:: ../images/traytooltip.jpg
 

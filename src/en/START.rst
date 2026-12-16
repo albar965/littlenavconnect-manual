@@ -39,6 +39,22 @@ as well as the X-Plane plugin (*Little Navmap*, *Little Navconnect* and *Little 
 
 You can see the Windows build type in the about dialog and in the window title bar (``64-bit`` or ``32-bit``).
 
+.. _note:
+
+  You have to connect to FSX or P3D using the 32-bit version of *Little Navconnect*. No plugin or
+  separate SimConnect installation is needed since *Little Navconnect* comes with its own copy of the
+  SimConnect library.
+
+  Download the archive ``LittleNavconnect-win32-3.0.17.zip`` which is included in all releases and
+  extract it into a suitable folder. Run *Little Navconnect* and it will connect to the simulator
+  automatically. See the included file ``README.txt``.
+
+  Open the connection dialog window in *Little Navmap* and click on the tab ``Network (also FSX and
+  P3D)``. Enter ``localhost`` in the field ``Hostname or IP Address`` and click connect.
+
+  You will see an :warning-style:`orange warning message` if you use a X-Plane scenery library when
+  trying to connect to FSX or P3D.
+
 Installation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
